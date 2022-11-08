@@ -4,7 +4,7 @@
 
 - [Ground Rule]()
 - [Backlog]()
-- [Figma]()
+- [Figma](https://www.figma.com/file/sywCENjtG6eLJKRrmzOtBi/web28?node-id=0%3A1)
 
 ## 스프린트 회의록
 

@@ -4,6 +4,7 @@
 
 - [Ground Rule]()
 - [Backlog]()
+- [Figma]()
 
 ## 스프린트 회의록
 

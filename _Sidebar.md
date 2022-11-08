@@ -2,7 +2,7 @@
 
 ## 규칙
 
-- [Ground Rule]()
+- [Ground Rule](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Ground-Rule)
 - [Backlog]()
 - [Figma](https://www.figma.com/file/sywCENjtG6eLJKRrmzOtBi/web28?node-id=0%3A1)
 

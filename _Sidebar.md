@@ -75,7 +75,7 @@
 
 ## 회고록
 
-- [week 1]()
+- [week 1](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-week1)
 - [week 2]()
 - [week 3]()
 - [week 4]()

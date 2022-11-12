@@ -22,7 +22,7 @@
     1. 회의를 진행하면서 꾸준히 메모하는 습관을 가지자
 
 # 개인 회고
-- 김강년:
+- 김강년: [링크](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-week1-%EA%B9%80%EA%B0%95%EB%85%84)
 - 박도희:
 - 윤성호: [링크](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%5D-week1---%EC%9C%A4%EC%84%B1%ED%98%B8)
 - 임현택:

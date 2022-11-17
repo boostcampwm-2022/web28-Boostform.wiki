@@ -21,7 +21,7 @@ type icon = "apple" | "bear" | "cat"
 
 ```
 
-- 클라이언트 디렉터리 구조
+- 클라이언트 디렉터리 구조 예시
 
 ```jsx
 - client

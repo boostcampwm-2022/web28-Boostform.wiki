@@ -9,7 +9,7 @@
 - [Tech Spec](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Tech-Spec)
 - [Figma](https://www.figma.com/file/sywCENjtG6eLJKRrmzOtBi/web28?node-id=0%3A1)
 - [Backlog](https://docs.google.com/spreadsheets/d/1wmghpzS_o2E0jAL-I3WhLWrmi8aHhDowsxvXdf_TPFE/edit#gid=0)
-- [API 명세]()
+- [API 명세](https://github.com/boostcampwm-2022/web28-Boostform/wiki/API-%EB%AA%85%EC%84%B8)
 
 ## 스프린트 회의록
 

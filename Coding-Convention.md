@@ -39,7 +39,7 @@ type icon = "apple" | "bear" | "cat"
   - utils
 ```
 
-- 서버 디렉터리 구조
+- 서버 디렉터리 구조 예시
 
 ```jsx
 - server

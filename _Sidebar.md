@@ -1,11 +1,14 @@
 ## Home
 
 ## 규칙
-
 - [Ground Rule](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Ground-Rule)
-- [Backlog](https://docs.google.com/spreadsheets/d/1wmghpzS_o2E0jAL-I3WhLWrmi8aHhDowsxvXdf_TPFE/edit#gid=0)
-- [Figma](https://www.figma.com/file/sywCENjtG6eLJKRrmzOtBi/web28?node-id=0%3A1)
+- [Coding Convention]()
+
+## 프로젝트 계획
 - [Tech Spec](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Tech-Spec)
+- [Figma](https://www.figma.com/file/sywCENjtG6eLJKRrmzOtBi/web28?node-id=0%3A1)
+- [Backlog](https://docs.google.com/spreadsheets/d/1wmghpzS_o2E0jAL-I3WhLWrmi8aHhDowsxvXdf_TPFE/edit#gid=0)
+- [API 명세]()
 
 ## 스프린트 회의록
 

@@ -27,10 +27,10 @@ type icon = "apple" | "bear" | "cat"
 - client
 	- assets
   - components
-		- NavBar
-			- NavBar.component.tsx
-			- NavBar.style.ts
-			- NavBar.type.ts
+	- NavBar
+		- NavBar.component.tsx
+		- NavBar.style.ts
+		- NavBar.type.ts
   - hooks
   - lib
   - pages

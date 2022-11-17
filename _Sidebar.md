@@ -3,7 +3,7 @@
 ## 규칙
 - [Ground Rule](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Ground-Rule)
 - [Coding Convention](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Coding-Convention)
-- [Branch & Commit Convention]()
+- [Branch & Commit Convention](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Branch-&-Commit-Convention)
 
 ## 프로젝트 계획
 - [Tech Spec](https://github.com/boostcampwm-2022/web28-Boostform/wiki/Tech-Spec)

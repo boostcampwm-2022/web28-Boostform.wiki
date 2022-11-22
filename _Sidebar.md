@@ -36,44 +36,36 @@
 <details>
   <summary>week 2</summary>
   <ul>
-    <li><a href="#">day1</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-15">day2</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-16">day3</a></li>
     <li><a href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-17">day4</a></li>
-    <li><a href="#">day5</a></li>
   </ul>
 </details>
 
 <details>
   <summary>week 3</summary>
   <ul>
-    <li><a href="#">day1</a></li>
-    <li><a href="#">day2</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-2022-11-22">day2</a></li>
     <li><a href="#">day3</a></li>
     <li><a href="#">day4</a></li>
-    <li><a href="#">day5</a></li>
   </ul>
 </details>
 
 <details>
   <summary>week 4</summary>
   <ul>
-    <li><a href="#">day1</a></li>
     <li><a href="#">day2</a></li>
     <li><a href="#">day3</a></li>
     <li><a href="#">day4</a></li>
-    <li><a href="#">day5</a></li>
   </ul>
 </details>
 
 <details>
   <summary>week 5</summary>
   <ul>
-    <li><a href="#">day1</a></li>
     <li><a href="#">day2</a></li>
     <li><a href="#">day3</a></li>
     <li><a href="#">day4</a></li>
-    <li><a href="#">day5</a></li>
   </ul>
 </details>
 

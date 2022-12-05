@@ -80,3 +80,6 @@
 
 ## 데모
 - [week 3](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C%5D-week3)
+
+## Problem & Solving
+- [게시판 성능 향상을 위한 캐싱](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5BProblem-&-Solving%5D-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BA%90%EC%8B%B1)

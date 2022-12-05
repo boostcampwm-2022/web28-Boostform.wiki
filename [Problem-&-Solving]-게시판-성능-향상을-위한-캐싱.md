@@ -22,7 +22,9 @@
 |No Cache|Cache|
 |---|---|
 |![RPS](https://user-images.githubusercontent.com/20670685/205629775-a56d962b-f81e-46b3-861c-efc92bb44056.png)|![RPS Cache](https://user-images.githubusercontent.com/20670685/205629806-d550816d-bd1b-49e1-99c3-e0547eefcda5.png)|
+|![Response Time](https://user-images.githubusercontent.com/20670685/205630818-9e734a80-329f-4b30-8972-39b8b3e90153.png)|![Response Time Cache](https://user-images.githubusercontent.com/20670685/205630761-c68eccc0-3272-4b94-a932-e717682bd77e.png)|
 |||
-|||
+
+
 
 

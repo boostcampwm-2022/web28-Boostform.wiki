@@ -5,7 +5,7 @@
 그만큼 사용자에게 익숙하고, 구현 자체도 복잡하지 않습니다.
 하지만 완성도를 높이는 순간 복잡하고 다양한 선택지가 생깁니다.
 이 글에서 게시판 기능 구현에서 생긴 고민들과 선택에 대해 다루도록 하겠습니다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cdfd7b0c-8276-4dea-a4ca-ba6553917068/paging-01.png" alt="완성된 게시판. 이 구조를 바탕으로 글을 작성하였습니다."></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913616-336ff354-96d9-4c89-94c3-edbe46a588e6.png" alt="완성된 게시판. 이 구조를 바탕으로 글을 작성하였습니다."></p>
 <p>완성된 게시판. 이 구조를 바탕으로 글을 작성하였습니다.</p>
 <h2>Offset vs Cursor</h2>
 <p>db에서 pagination을 하는 방법 두가지, offset과 cursor가 있습니다.
@@ -37,8 +37,8 @@ offset - page (data) | cursor - cursor-position
 <p>게시판 구현시 고려사항으로 페이지 존재여부가 있습니다.
 페이지의 존재 여부에 따라서 브라우저 화면에 표시할 페이지 버튼이 달라지기 때문입니다.
 (먼저 페이지당 최대 버튼 수를 채워놓고 버튼 클릭 시 해당하는 페이지가 없을 경우 따로 처리하는 방법도 있습니다.)</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d77371f9-1058-46c0-aa97-5040170a1dfb/paging-03.png" alt="paging-03.png"></p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6edd95b3-c8b7-4de0-aeb0-bb7719e63497/paging-02.png" alt="paging-02.png"></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913618-fef14227-07ed-4984-982a-f2d68272ebf9.png" alt="paging-03.png"></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913617-b068ac9a-25f5-4923-a5e6-ed69a3de90dd.png" alt="paging-02.png"></p>
 <p>다음 페이지의 존재 여부를 확인하려면 역시 db에서 count를 해야합니다.
 (한번에 보여주는 페이지 버튼 수) * (한 페이지의 데이터 수) 만큼 count 하여 표시할 버튼의 수를 계산할 수 있습니다.</p>
 <p>이렇게 다음 페이지 버튼을 위한 처리를 적용했습니다.</p>
@@ -60,7 +60,7 @@ cache hit할 확률이 높은 데이터, 즉 자주 사용할 데이터를 cachi
 <p>게시판에서는 현재 페이지와 가까운 페이지들이 이에 해당한다고 판단하였습니다.
 보통 사용자는 게시판에서 가까운 페이지를 조회합니다.
 그렇다면 1 페이지에 접근 시 2~10 페이지까지 함께 caching 하면 됩니다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5c3a7365-33fd-44ad-a549-772f10f0463d/paging-04.png" alt="paging-04.png"></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913619-f2f54990-5a8c-4f3e-b1b9-49533e17724f.png" alt="paging-04.png"></p>
 <p>하지만 몇가지 문제로 최종적으로 적용은 하지 않은채, 사용한 페이지만 caching 하고 있습니다.
 우선 몇 페이지 까지가 함께 caching 하기 적절한가? 라는 문제입니다.</p>
 <p>이는 좀 더 실험적으로 얻어야 의미있는 답을 얻을 수 있어보인다 판단했습니다.
@@ -76,10 +76,10 @@ db에 n번 접근하는가, 아니면 한번 1번 대량으로 읽고, n개로 �
 사람마다 검색 키워드는 겹치는 경우가 적기 때문에 다시 사용될 확률이 낮다 판단했습니다.
 그래서 카테고리, 정렬 등의 기준에 따라서만 caching을 하고 있습니다.
 특히 기본 페이지는 모든 사용자가 처음 접근하는 페이지이기 때문에 hit율이 높습니다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/89542ea0-f11b-4b7a-81e6-28e47dcf855e/paging-06.png" alt="paging-06.png"></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913621-1ac258b4-f893-4f2c-8006-46aa845c26ec.png" alt="paging-06.png"></p>
 <p>그리고 다음 페이지 존재 여부를 caching 하고 있습니다.
 일반적으로 사용자는 게시판에서 한번 검색을 하면, 바로 다음 검색으로 넘어가지 않고 (1, 2, 5, …, n)처럼 임의로 페이지를 이동합니다.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/678c9098-29d7-4424-af58-a122a720c471/paging-07.png" alt="paging-07.png"></p>
+<p><img src="https://user-images.githubusercontent.com/20670685/206913620-607e3a65-f119-4f42-b42d-49bb36e74941.png" alt="paging-07.png"></p>
 <p>그때마다 (한번에 보여주는 페이지 버튼 수) * (한 페이지의 데이터 수)를 검색하는 것은 비효율적입니다.
 그래서 공통으로 사용할 count 정보를 caching하여 사용했습니다.</p>
 <h2>정합성</h2>

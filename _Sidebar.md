@@ -17,7 +17,7 @@
 - [week 3](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-week3)
 - [week 4](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-week4)
 - [week 5](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-week5)
-- [week 6]()
+- [week 6](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D%5D-week6)
 
 ## 데일리 스크럼
 

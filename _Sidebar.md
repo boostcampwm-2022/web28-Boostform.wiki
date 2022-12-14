@@ -73,7 +73,7 @@
   <summary>week 6</summary>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12---14#1214-%EC%88%98-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">day2</a></li>
-    <li><a  href=#>day3</a></li>
+    <li><a  href="https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-12---14">day3</a></li>
     <li><a href=#>day4</a></li>
   </ul>
 </details>

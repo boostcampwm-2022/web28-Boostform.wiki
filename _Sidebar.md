@@ -69,6 +69,15 @@
   </ul>
 </details>
 
+<details>
+  <summary>week 6</summary>
+  <ul>
+    <li><a href=#>day2</a></li>
+    <li><a  href=#>day3</a></li>
+    <li><a href=#>day4</a></li>
+  </ul>
+</details>
+
 ## 회고록
 
 - [week 1](https://github.com/boostcampwm-2022/web28-Boostform/wiki/%5B%ED%9A%8C%EA%B3%A0%EB%A1%9D%5D-week1)

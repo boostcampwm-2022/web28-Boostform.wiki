@@ -1,5 +1,11 @@
-### Welcome to the web28-Boostform wiki!
-부스트캠퍼들을 위한 설문조사 서비스
+## Welcome to the web28-Boostform wiki!
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/96734037/207758152-ec8133a6-ce5f-4610-9ae5-c810a264d11f.png" width="500" height="310" />   
+</p>
+
+<p align="center">
+부스트 캠퍼들을 위한 설문조사 서비스
+</p>
 
 ### 시무28조 조원
 
